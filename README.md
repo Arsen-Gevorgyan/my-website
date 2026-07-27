@@ -1,13 +1,28 @@
-# Read me!
-I am a Software Engineer(*Only Student*)
-I am Learning programming from 13 years old, and now I am **18**
-I make few projects in my 18
----
-## Few of my projects
-- Slack Bot
-- Ship game
-- Web OS
+# Hi, I'm Arsen Gevorgyan
 
-## Preview
+I'm an 18-year-old programming student from Armenia. I've been learning programming since I was 13 and enjoy building software, games, and web applications to improve my skills.
 
-![Website Preview](https://cdn.hackclub.com/019f9fd8-8f62-7d0e-9f72-089b446082b4/screenshot.png)
+## Projects
+
+### Slack Bot
+A Slack bot built with JavaScript for automating tasks and responding to commands.
+
+### Ship Game
+A small game created as part of a game jam.
+
+### Web OS
+A browser-based operating system interface inspired by desktop environments.
+
+### Personal Portfolio
+A responsive portfolio website built with HTML, CSS, and JavaScript.
+
+## Currently Learning
+
+- C
+- Godot
+- Blender
+
+## Connect
+
+- GitHub: https://github.com/Arsen-Gevorgyan
+- Portfolio: https://arsen-gevorgyan.github.io/my-website/
